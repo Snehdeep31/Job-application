@@ -1,0 +1,43 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+# =========================
+# Frontend
+# =========================
+node_modules/
+dist/
+build/
+
+# Environment / Secrets
+.env
+.env.local
+.env.*
+!.env.example
+
+# =========================
+# Spring Boot / Maven
+# =========================
+target/
+*.jar
+
+# =========================
+# IntelliJ IDEA
+# =========================
+.idea/
+*.iml
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
